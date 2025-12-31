@@ -1,0 +1,17 @@
+# Chrome / Extension
+chrome_profile/
+RektCaptcha_Extension/
+omo_extension/
+
+# Python
+__pycache__/
+venv/
+*.pyc
+
+# Sensitive
+credentials.json
+
+# Build
+build/
+dist/
+*.log
